@@ -1,0 +1,9 @@
+name: eu-funds
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - pandas
+  - requests
+  - pyyaml
+  - jupyter

@@ -1,0 +1,31 @@
+# --- Data: se regenera con el codigo de src/, no se versiona ---
+data/raw/*.csv
+data/processed/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Entornos / IDE ---
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+
+# --- Windows ---
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.tmp
+~$*
+
+# --- Herramientas locales ---
+.claude/
