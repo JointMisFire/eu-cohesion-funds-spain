@@ -1,0 +1,113 @@
+period,cci,source_programme_title,region_type,canonical_region_name,nuts2_code
+2014-2020,2014ES16RFOP021,País Vasco  - ERDF,regional,Pais Vasco,ES21
+2014-2020,2014ES06RDRP005,Canarias - Rural Development,regional,Canarias,ES70
+2014-2020,2014ES06RDRP003,Asturias - Rural Development,regional,Asturias,ES12
+2014-2020,2014ES06RDRP011,Galicia  - Rural Development,regional,Galicia,ES11
+2014-2020,2014ES16RFOP011,Cataluña  - ERDF,regional,Cataluna,ES51
+2014-2020,2014ES06RDRP012,Madrid - Rural Development,regional,Madrid,ES30
+2014-2020,2014ES05SFTA001,Technical Assistance - ES - ESF,thematic,,
+2014-2020,2014ES05SFOP010,Navarra - ESF,regional,Navarra,ES22
+2014-2020,2014ES06RDRP015,País Vasco - Rural Development,regional,Pais Vasco,ES21
+2014-2020,2014ES16RFOP013,Valenciana - ERDF,regional,Comunitat Valenciana,ES52
+2014-2020,2014ES05SFOP005,Baleares  - ESF,regional,Illes Balears,ES53
+2014-2020,2014ES16RFOP002,Multi-regional Spain - ERDF,national,,
+2014-2020,2014ES06RDNP001,Spain - National Rural Development,national,,
+2014-2020,2014ES06RDRP008,Castilla y León  - Rural Development,regional,Castilla y Leon,ES41
+2014-2020,2014ES06RDRP007,Castilla-La Mancha  - Rural Development,regional,Castilla-La Mancha,ES42
+2014-2020,2014ES06RDRP016,La Rioja  - Rural Development,regional,La Rioja,ES23
+2014-2020,2014ES05SFOP014,Canarias - ESF,regional,Canarias,ES70
+2014-2020,2014ES05SFOP006,Castilla y León  - ESF,regional,Castilla y Leon,ES41
+2014-2020,2014ES05M9OP001,Youth Employment - ES - ESF/YEI,thematic,,
+2014-2020,2014ES06RDRP002,Aragón  - Rural Development,regional,Aragon,ES24
+2014-2020,2014ES06RDRP013,Murcia - Rural Development,regional,Region de Murcia,ES62
+2014-2020,2014ES05SFOP016,Extremadura - ESF,regional,Extremadura,ES43
+2014-2020,2014ES06RDRP001,Andalucía - Rural Development,regional,Andalucia,ES61
+2014-2020,2014ES06RDRP009,Cataluña  - Rural Development,regional,Cataluna,ES51
+2014-2020,2014ES05SFOP007,Cataluña  - ESF,regional,Cataluna,ES51
+2014-2020,2014ES06RDRP014,Navarra - Rural Development,regional,Navarra,ES22
+2014-2020,2014ES16RFOP010,Castilla-La Mancha  - ERDF,regional,Castilla-La Mancha,ES42
+2014-2020,2014ES06RDRP017,Valenciana - Rural Development,regional,Comunitat Valenciana,ES52
+2014-2020,2014ES16RFOP016,La Rioja  - ERDF,regional,La Rioja,ES23
+2014-2020,2014ES16RFOP015,Galicia  - ERDF,regional,Galicia,ES11
+2014-2020,2014ES06RDRP004,Baleares  - Rural Development,regional,Illes Balears,ES53
+2014-2020,2014ES05SFOP003,Murcia - ESF,regional,Region de Murcia,ES62
+2014-2020,2014ES06RDRP010,Extremadura - Rural Development,regional,Extremadura,ES43
+2014-2020,2014ES16RFOP001,Smart Growth (merged 2017 with Multi-regional Spain) - ES - ERDF,national,,
+2014-2020,2014ES16RFOP012,Ceuta  - ERDF,regional,Ceuta,ES63
+2014-2020,2014ES05SFOP012,Social inclusion and social economy - ES - ESF,thematic,,
+2014-2020,2014ES16RFOP004,Aragón  - ERDF,regional,Aragon,ES24
+2014-2020,2014ES05SFOP002,Employment training and education - ES - ESF,thematic,,
+2014-2020,2014ES16RFSM001,SME Initiative - ES - ERDF,thematic,,
+2014-2020,2014ES14MFOP001,Maritime and Fisheries - Spain,national,,
+2014-2020,2014ES06RDRP006,Cantabria - Rural Development,regional,Cantabria,ES13
+2014-2020,2014ES16RFOP019,Murcia  - ERDF,regional,Region de Murcia,ES62
+2014-2020,2014ES16RFOP020,Navarra  - ERDF,regional,Navarra,ES22
+2014-2020,2014ES16RFOP014,Extremadura  - ERDF,regional,Extremadura,ES43
+2014-2020,2014ES05SFOP004,Asturias - ESF,regional,Asturias,ES12
+2014-2020,2014ES16RFOP007,Canarias - ERDF,regional,Canarias,ES70
+2014-2020,2014ES16RFOP008,Cantabria  - ERDF,regional,Cantabria,ES13
+2014-2020,2014ES05SFOP011,País Vasco - ESF,regional,Pais Vasco,ES21
+2014-2020,2014ES16RFOP018,Melilla  - ERDF,regional,Melilla,ES64
+2014-2020,2014ES05SFOP019,Cantabria - ESF,regional,Cantabria,ES13
+2014-2020,2014ES16RFOP005,Asturias  - ERDF,regional,Asturias,ES12
+2014-2020,2014ES05SFOP022,Andalucía - ESF,regional,Andalucia,ES61
+2014-2020,2014ES05SFOP020,Valenciana - ESF,regional,Comunitat Valenciana,ES52
+2014-2020,2014ES05SFOP017,Melilla  - ESF,regional,Melilla,ES64
+2014-2020,2014ES05SFOP001,La Rioja  - ESF,regional,La Rioja,ES23
+2014-2020,2014ES05SFOP015,Castilla-La Mancha  - ESF,regional,Castilla-La Mancha,ES42
+2014-2020,2014ES16RFOP003,Andalucía  - ERDF,regional,Andalucia,ES61
+2014-2020,2014ES16RFOP006,Baleares  - ERDF,regional,Illes Balears,ES53
+2014-2020,2014ES05SFOP018,Aragón  - ESF,regional,Aragon,ES24
+2014-2020,2014ES05SFOP008,Ceuta  - ESF,regional,Ceuta,ES63
+2014-2020,2014ES05SFOP009,Galicia  - ESF,regional,Galicia,ES11
+2014-2020,2014ES16RFOP009,Castilla y León  - ERDF,regional,Castilla y Leon,ES41
+2014-2020,2014ES05SFOP021,Madrid - ESF,regional,Madrid,ES30
+2014-2020,2014ES16RFOP017,Madrid  - ERDF,regional,Madrid,ES30
+2021-2027,2021ES16RFPR012,Valencia - ERDF,regional,Comunitat Valenciana,ES52
+2021-2027,2021ES16RFPR006,Canarias - ERDF,regional,Canarias,ES70
+2021-2027,2021ES05SFPR003,"Social Inclusion, Child Guarantee and Fight Against Poverty - ES - ESF+",thematic,,
+2021-2027,2021ES16RFPR010,Cataluña - ERDF,regional,Cataluna,ES51
+2021-2027,2021ES05SFPR017,Galicia - ESF+,regional,Galicia,ES11
+2021-2027,2021ES16RFPR001,Plurirregional - ES  - ERDF,national,,
+2021-2027,2021ES05SFPR019,Madrid - ESF+,regional,Madrid,ES30
+2021-2027,2021ES05SFPR002,"Employment, Education, Training and Social Economy - ES - ESF+",thematic,,
+2021-2027,2021ES05SFPR016,Extermadura - ESF+,regional,Extremadura,ES43
+2021-2027,2021ES16RFPR005,Baleares - ERDF,regional,Illes Balears,ES53
+2021-2027,2021ES16RFPR014,Galicia - ERDF,regional,Galicia,ES11
+2021-2027,2021ES16RFPR002,Andalucía - ERDF,regional,Andalucia,ES61
+2021-2027,2021ES16RFPR004,Asturias - ERDF,regional,Asturias,ES12
+2021-2027,2021ES05SFPR022,Navarra - ESF+,regional,Navarra,ES22
+2021-2027,2021ES16JTPR001,Just Transition - ES - JTF,national,,
+2021-2027,2021ES16RFPR016,Madrid - ERDF,regional,Madrid,ES30
+2021-2027,2021ES16RFPR007,Cantabria - ERDF,regional,Cantabria,ES13
+2021-2027,2021ES16RFPR013,Extremadura - ERDF,regional,Extremadura,ES43
+2021-2027,2021ES65ISPR001,Spain - ISF,thematic,,
+2021-2027,2021ES05SFPR011,Cataluna - ESF+,regional,Cataluna,ES51
+2021-2027,2021ES16RFPR009,Castilla-La Mancha - ERDF,regional,Castilla-La Mancha,ES42
+2021-2027,2021ES05SFPR010,Cantabria - ESF+,regional,Cantabria,ES13
+2021-2027,2021ES16RFPR003,Aragón  - ERDF,regional,Aragon,ES24
+2021-2027,2021ES05SFPR015,Valencia - ESF+,regional,Comunitat Valenciana,ES52
+2021-2027,2021ES16RFPR008,Castilla y Léon - ERDF,regional,Castilla y Leon,ES41
+2021-2027,2021ES16RFPR015,La Rioja - ERDF,regional,La Rioja,ES23
+2021-2027,2021ES05SFPR021,Murcia - ESF+,regional,Region de Murcia,ES62
+2021-2027,2021ES05SFPR012,Castilla La Mancha - ESF+,regional,Castilla-La Mancha,ES42
+2021-2027,2021ES05SFPR005,Andalucia - ESF+,regional,Andalucia,ES61
+2021-2027,2021ES05SFPR009,Canarias - ESF+,regional,Canarias,ES70
+2021-2027,2021ES16RFPR020,País Vasco - ERDF,regional,Pais Vasco,ES21
+2021-2027,2021ES16RFPR017,Melilla - ERDF,regional,Melilla,ES64
+2021-2027,2021ES16RFPR018,Murcia - ERDF,regional,Region de Murcia,ES62
+2021-2027,2021ES14MFPR001,Spain - EMFAF,national,,
+2021-2027,2021ES05SFPR006,Aragon - ESF+,regional,Aragon,ES24
+2021-2027,2021ES65BVPR001,Spain - BMVI,thematic,,
+2021-2027,2021ES05SFPR014,Ceuta - ESF+,regional,Ceuta,ES63
+2021-2027,2021ES05SFPR013,Castilla Leon - ESF+,regional,Castilla y Leon,ES41
+2021-2027,2021ES65AMPR001,Spain - AMIF,thematic,,
+2021-2027,2021ES05SFPR008,Baleares - ESF+,regional,Illes Balears,ES53
+2021-2027,2021ES05SFPR007,Asturias - ESF+,regional,Asturias,ES12
+2021-2027,2021ES05SFPR001,Youth Employment - ES - ESF+,thematic,,
+2021-2027,2021ES16RFPR011,Ceuta - ERDF,regional,Ceuta,ES63
+2021-2027,2021ES05SFPR020,Melilla - ESF+,regional,Melilla,ES64
+2021-2027,2021ES05SFPR004,Basic Material Assistance - ES - ESF+,thematic,,
+2021-2027,2021ES16RFPR019,Navarra - ERDF,regional,Navarra,ES22
+2021-2027,2021ES05SFPR023,Pais Vasco - ESF+,regional,Pais Vasco,ES21
+2021-2027,2021ES05SFPR018,La Rioja - ESF+,regional,La Rioja,ES23

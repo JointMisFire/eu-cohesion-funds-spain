@@ -47,11 +47,29 @@ análisis de datos.
 - Entorno: conda ("eu-funds"), environment.yml como fuente de verdad.
 - data/raw/ es intocable: toda transformación queda en notebooks/scripts.
 - Los CSVs no se versionan en Git; el script de fetch es la reproducibilidad.
-- Grano de la tabla maestra: región NUTS2 × fondo × periodo × año ×
-  objetivo temático × métrica financiera.
-- Diccionario canónico de regiones en config/regions.csv; todo join pasa
-  por ahí.
-- Definiciones de métricas en GLOSSARY.md antes de construir visuales.
+- Grano de la tabla maestra (revisado tras 01_exploration): **programa
+  (CCI) × prioridad/categoría × año**, no "región × fondo × periodo" como
+  se planteó al inicio — los programas nacionales/plurirregionales
+  (Plurirregional, AMIF, ISF, EMFAF, Youth Employment, Technical
+  Assistance...) no tienen región y varios de ellos coexisten dentro del
+  mismo fondo+periodo, así que esa combinación no es clave única. Región,
+  fondo y objetivo temático son atributos del CCI/prioridad, resueltos
+  vía tablas de dimensión (config/regions.csv, y un crosswalk TO↔PO
+  pendiente de construir en 02_cleaning). Detalle exacto de grano por
+  periodo aún por cerrar en 02_cleaning (2021-2027 añade dimensiones
+  category_code/dimension_type que 2014-2020 no tiene).
+- Diccionario canónico de regiones en config/regions.csv (112 filas,
+  clave = CCI, no texto libre — hay tildes/typos inconsistentes entre
+  periodos, p.ej. "Castilla y León" vs "Castilla y Léon"). Columnas:
+  period, cci, source_programme_title, region_type
+  (regional/national/thematic), canonical_region_name, nuts2_code.
+  Todo join de región pasa por ahí.
+- Convención de mapa: el choropleth filtra a region_type=='regional'
+  únicamente; KPIs y tablas por fondo/tema usan la tabla completa (todos
+  los region_type) para que los totales de España cuadren con cifras
+  oficiales. Así es como lo resuelve el propio cohesiondata.ec.europa.eu.
+- Definiciones de métricas en GLOSSARY.md (creado, ver raíz del repo)
+  antes de construir visuales.
 - Rutas relativas siempre.
 
 ## Estado actual
@@ -75,8 +93,27 @@ Datasets descargados en data/raw/ (no versionados en Git):
   devuelve filas vacías. Este es el dataset real detrás de esos
   gráficos (encontrado vía el campo parent_fxf del catálogo Socrata).
 
-Siguiente paso: notebook 01_exploration (mapeo NUTS, categorías
-temáticas entre periodos, definición de "ejecución").
+notebooks/01_exploration.ipynb completado y ejecutado (11 celdas de
+código, sin errores). Hallazgos principales:
+- Ningún dataset trae columna NUTS explícita; región va embebida como
+  texto libre en el título del programa, con tildes/typos inconsistentes
+  → resuelto con config/regions.csv keyed por CCI.
+- Métricas financieras: ambos periodos reportan coste total (UE+nacional);
+  el importe solo-UE es un campo derivado (tasa × total), verificado
+  exacto en ambos periodos. La tasa viene en unidades distintas:
+  porcentaje (0-100) en 2014-2020, fracción (0-1) en 2021-2027.
+- 1,168 duplicados exactos en 2021-2027 España, todos con
+  category_code=='999' (asistencia técnica a tipo fijo) — seguro
+  eliminarlos con drop_duplicates() antes de sumar planned.
+- Categorías temáticas NO son mapeables 1:1 entre periodos (11 TO vs
+  5-6 PO); solo comparables agregadas vía crosswalk manual (pendiente
+  en 02_cleaning). Ojo: pol_obj_code=='1' en 2021-2027 se reutiliza para
+  temas de Interior/Migración no relacionados con cohesión.
+
+Siguiente paso: notebook 02_cleaning (construir tabla de hechos +
+dimensiones en modelo estrella, aplicar el crosswalk TO↔PO, decidir si
+excluir AMIF/BMVI/ISF del alcance FEDER/FSE+, drop_duplicates en la
+asistencia técnica a tipo fijo).
 
 ## Nota de entorno
 El `python` del PATH por defecto en esta máquina es el alias de
@@ -84,7 +121,6 @@ Microsoft Store, no el del entorno conda. Para ejecutar scripts hay que
 usar el intérprete del entorno directamente:
 `/c/Users/jorge/anaconda3/envs/eu-funds/python.exe`.
 
-## Pendiente de decidir (se resolverá en el notebook 01 contra datos reales)
-- Versión NUTS de cada dataset y mapeo entre categorías temáticas de
-  ambos periodos.
-- Definiciones exactas de "ejecución" según las columnas disponibles.
+Kernel de Jupyter "eu-funds" registrado (`python -m ipykernel install
+--user --name eu-funds`) para poder ejecutar notebooks con
+`jupyter nbconvert --execute` o desde Jupyter normal.
