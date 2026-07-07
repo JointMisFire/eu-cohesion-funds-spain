@@ -57,7 +57,32 @@ análisis de datos.
 ## Estado actual
 Setup inicial completado: estructura de carpetas, entorno conda,
 .gitignore, README provisional y repo Git.
-Siguiente paso: script de fetch de datos (src/fetch_data.py).
+
+Script de descarga completado: config/datasets.yaml + src/fetch_data.py.
+Descarga por streaming (los CSVs pesan decenas/cientos de MB), valida
+que la respuesta es CSV real (Content-Type + primera línea) antes de
+guardar, y nombra los archivos con la fecha de descarga.
+
+Datasets descargados en data/raw/ (no versionados en Git):
+- esif_2014_2020_finance_<fecha>.csv (ESIF 2014-2020 Finance
+  Implementation Details, id Socrata 99js-gm52): grano
+  programa/prioridad/fondo/objetivo temático/año.
+- esif_2021_2027_finance_<fecha>.csv (2021-2027 Finances Detailed
+  Planned vs Implemented timeseries, id Socrata 3git-md5z): grano
+  programa/prioridad/objetivo específico/categoría/ciclo de reporte.
+  Nota: las páginas del portal con nombres parecidos ("21-27 finances
+  implemented by fund/timeseries") son gráficos, no datasets — su API
+  devuelve filas vacías. Este es el dataset real detrás de esos
+  gráficos (encontrado vía el campo parent_fxf del catálogo Socrata).
+
+Siguiente paso: notebook 01_exploration (mapeo NUTS, categorías
+temáticas entre periodos, definición de "ejecución").
+
+## Nota de entorno
+El `python` del PATH por defecto en esta máquina es el alias de
+Microsoft Store, no el del entorno conda. Para ejecutar scripts hay que
+usar el intérprete del entorno directamente:
+`/c/Users/jorge/anaconda3/envs/eu-funds/python.exe`.
 
 ## Pendiente de decidir (se resolverá en el notebook 01 contra datos reales)
 - Versión NUTS de cada dataset y mapeo entre categorías temáticas de

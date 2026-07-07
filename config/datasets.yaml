@@ -1,0 +1,20 @@
+# Dataset registry for src/fetch_data.py
+#
+# Both datasets come from the Cohesion Open Data Platform
+# (cohesiondata.ec.europa.eu), built on Socrata. Direct CSV export follows
+# the pattern: https://<domain>/api/views/<resource_id>/rows.csv?accessType=DOWNLOAD
+
+datasets:
+  esif_2014_2020_finance:
+    name: "ESIF 2014-2020 Finance Implementation Details"
+    url: "https://cohesiondata.ec.europa.eu/api/views/99js-gm52/rows.csv?accessType=DOWNLOAD"
+    filename_prefix: "esif_2014_2020_finance"
+
+  esif_2021_2027_finance:
+    # This is the raw dataset behind the "21-27 finances implemented..."
+    # charts on the platform (those chart pages return empty rows via API;
+    # this is their parent dataset, identified via parent_fxf in the
+    # Socrata catalog).
+    name: "2021-2027 Finances Detailed Planned vs Implemented (timeseries)"
+    url: "https://cohesiondata.ec.europa.eu/api/views/3git-md5z/rows.csv?accessType=DOWNLOAD"
+    filename_prefix: "esif_2021_2027_finance"
